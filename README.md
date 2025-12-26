@@ -120,45 +120,45 @@ VITE_API_URL=http://localhost:5000/api
 
 ### How to run the project
 ```
- In cmd:
-```
 - cd backend
 - npm install
 - npm run dev
+```
+
 
 backend runs at : http://localhost:5000
 
 ### How to run frontend
 ```
- In cmd:
-```
 - cd frontend
 - npm install
 - npm run dev
+```
+
 
 frontend runs at : http://localhost:5173
 
-### API Overview
+## API Overview
 
-# Authentication
+### Authentication
 - POST /api/auth/register
 - POST /api/auth/login
 
-# Videos
+### Videos
 - POST   /api/videos/upload
 - GET    /api/videos
 - GET    /api/stream/:videoId
 - PATCH  /api/videos/:id/approve
 - DELETE /api/videos/:id
 
-# Users (Admin)
+### Users (Admin)
 - POST   /api/videos/upload
 - GET    /api/videos
 - GET    /api/stream/:videoId
 - PATCH  /api/videos/:id/approve
 - DELETE /api/videos/:id
 
-# Organization (Admin)
+### Organization (Admin)
 - GET    /api/organization
 - PATCH  /api/organization
 
